@@ -1,0 +1,33 @@
+{
+  "name": "tos-risk-raporu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kullanım koşullarını okuyup alıntıyla kanıtlanmış risk raporu çıkaran Chrome uzantısı",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@page-agent/page-controller": "^1.12.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.10",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "cypress": "^16.7.0",
+    "esbuild": "^0.28.2",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc -p .",
+    "eval": "node --env-file-if-exists=.env eval/run.ts",
+    "demo": "node scripts/build.mjs --e2e && cypress run --browser chrome",
+    "demo:page": "node demo/server.mjs"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

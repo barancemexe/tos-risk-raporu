@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<title>Sözleşme Risk Raporu ayarları</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.55 system-ui, "Segoe UI", sans-serif; max-width: 560px; margin: 40px auto; padding: 0 20px; }
+  form { display: grid; gap: 18px; }
+  label { display: grid; gap: 5px; font-weight: 600; }
+  label.check { display: flex; gap: 10px; align-items: start; font-weight: 400; }
+  input:not([type=checkbox]), select { font: inherit; padding: 8px 10px; }
+  button { font: inherit; font-weight: 600; padding: 9px 16px; justify-self: start; }
+  small { font-weight: 400; }
+</style>
+<h1>Sözleşme Risk Raporu</h1>
+<p>Bu uzantı hukuki tavsiye vermez.</p>
+<form id="form">
+  <label>Sağlayıcı
+    <select name="provider"><option value="gemini">Google Gemini</option><option value="anthropic">Anthropic Claude</option></select>
+  </label>
+  <label>API anahtarı
+    <input name="apiKey" type="password" autocomplete="off" spellcheck="false">
+    <small>Bu bilgisayarda, uzantının deposunda şifrelenmeden durur. Yalnızca seçtiğiniz sağlayıcıya gönderilir. Boş bırakırsanız yalnızca kural taraması çalışır.</small>
+  </label>
+  <label>Model
+    <input name="model" spellcheck="false">
+  </label>
+  <label class="check"><input name="autoAnalyze" type="checkbox">
+    <span>Sözleşme sayfası açılınca raporu kendiliğinden çıkar. Her sayfa sağlayıcınızda ücret veya kota harcar.</span></label>
+  <button>Kaydet</button>
+  <p id="status" role="status"></p>
+</form>
+<script type="module" src="options.js"></script>
+</html>

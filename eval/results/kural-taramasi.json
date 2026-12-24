@@ -1,0 +1,2598 @@
+[
+ {
+  "id": "automattic-privacy",
+  "report": {
+   "url": "https://automattic.com/privacy/",
+   "title": "Automattic Privacy Policy",
+   "engine": "kural taraması",
+   "mode": "rules",
+   "coverage": 0,
+   "score": {
+    "low": 0,
+    "high": 29,
+    "label": "Düşük ile orta arası"
+   },
+   "findings": [
+    {
+     "category": "data_sharing",
+     "quote": "We aim to make it as simple as possible for you to control what information on your website is shared publicly (or kept private), indexed by search engines, and permanently deleted.",
+     "start": 364,
+     "end": 545,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "We aim for full transparency on how we gather, use, and share your personal information.",
+     "start": 634,
+     "end": 722,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "Below we explain how we collect, use, and share information about you, along with the choices that you have with respect to that information.",
+     "start": 3235,
+     "end": 3376,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "We share information about you in limited circumstances, and with appropriate safeguards on your privacy.",
+     "start": 20548,
+     "end": 20653,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "Subsidiaries and independent contractors: We may disclose information about you to our subsidiaries and independent contractors who need the information to help us provide our Services or process the information on our behalf.",
+     "start": 20763,
+     "end": 20989,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "Third-party vendors: We may share information about you with third-party vendors who need the information in order to provide their services to us, or to provide their services to you or your site.",
+     "start": 21130,
+     "end": 21327,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "Legal and regulatory requirements: We may disclose information about you in response to a subpoena, court order, or other governmental request.",
+     "start": 22943,
+     "end": 23086,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "Additionally, if you have a domain registered with WordPress.com, we may share your information to comply with the Internet Corporation for Assigned Names and Numbers’ (ICANN) regulations, rules, or policies.",
+     "start": 23214,
+     "end": 23422,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "For example, your information relating to your domain registration may be available in the WHOIS database, or we may be required to share your information with ICANN-approved Dispute Resolution Service Providers.",
+     "start": 23423,
+     "end": 23635,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "To protect rights, property, and others: We may disclose information about you when we believe in good faith that disclosure is reasonably necessary to protect the property or rights of Automattic, third parties, or the public at large.",
+     "start": 23719,
+     "end": 23955,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "For example, if we have a good faith belief that there is an imminent danger of death or serious physical injury, we may disclose information related to the emergency without delay.",
+     "start": 23956,
+     "end": 24137,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "Business transfers: In connection with any merger, sale of company assets, or acquisition of all or a portion of our business by another company, or in the unlikely event that Automattic goes out of business or enters bankruptcy, user information would likely be one of the assets that is transferred or acquired by a third party.",
+     "start": 24138,
+     "end": 24468,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "With your consent: We may share and disclose information with your consent or at your direction.",
+     "start": 24697,
+     "end": 24793,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "For example, we may share your information with third parties when you authorize us to do so, like when you connected your site to a social media service through our Publicize feature.",
+     "start": 24794,
+     "end": 24978,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "Aggregated or de-identified information: We may share information that has been aggregated or de-identified, so that it can no longer reasonably be used to identify you.",
+     "start": 24979,
+     "end": 25148,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "Site owners: If you have a WordPress.com account and interact with another site using our Services, your information may be shared with the administrators of the site.",
+     "start": 25336,
+     "end": 25503,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "Information Shared Publicly",
+     "start": 26315,
+     "end": 26342,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "Information that you choose to make public is — you guessed it — disclosed publicly.",
+     "start": 26343,
+     "end": 26427,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "Laws in some US states require us to provide residents with additional information about the categories of personal information we collect and share, where we get that personal information, and how and why we use it.",
+     "start": 33106,
+     "end": 33322,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "And we share this information with the categories of third parties described in the Sharing Information section.",
+     "start": 34994,
+     "end": 35106,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "We never directly sell your personal information in the conventional sense (i.e., for money).",
+     "start": 36150,
+     "end": 36243,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "We may share your information as necessary with our third-party service providers to provide our services to you.",
+     "start": 36244,
+     "end": 36357,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "To the extent that we share your information with certain advertising, marketing, or analytics vendors, this can be considered a “sale” or “share” in certain U.S. States, which you may have the right to opt out of.",
+     "start": 36358,
+     "end": 36572,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "We don’t knowingly sell or share personal information of those under 16.",
+     "start": 37570,
+     "end": 37642,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "As part of our advertising program, we and our users do use cookies to share certain device identifiers and information about your browsing activities with our advertising partners, and those advertising partners may use that information to show you personalized ads on some of our users’ sites and some of our own.",
+     "start": 38129,
+     "end": 38444,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "The personal information we share includes online identifiers; internet or other network or device activity (such as cookie information, other device identifiers, and IP address); and geolocation data (approximate location information from your IP address).",
+     "start": 38445,
+     "end": 38702,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "We do not sell (or share) information through our ads program that identifies you personally, like your name or contact information.",
+     "start": 38808,
+     "end": 38940,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "July 12, 2023: Added new example of information shared with site owners.",
+     "start": 48740,
+     "end": 48812,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "As another example, if we are legally required to maintain a copy of your personal information we may deny your request to delete your personal information.",
+     "start": 40069,
+     "end": 40225,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "tracking",
+     "quote": "Log information: Like most online service providers, we collect information that web browsers, mobile devices, and servers typically make available, including the browser type, IP address, unique device identifiers, language preference, referring site, the date and time of access, operating system, and mobile network information.",
+     "start": 9929,
+     "end": 10260,
+     "severity": "medium",
+     "explanation": "Davranışınız çerez ve benzeri araçlarla izlenir, reklam için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "tracking",
+     "quote": "Transactional information: When you make a purchase through our Services, we collect information about the transaction, such as product details, purchase price, and the date and location of the transaction.",
+     "start": 10395,
+     "end": 10601,
+     "severity": "medium",
+     "explanation": "Davranışınız çerez ve benzeri araçlarla izlenir, reklam için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "tracking",
+     "quote": "We may also collect information about your precise location via our mobile apps (like when you post a photograph with location information) if you allow us to do so through your mobile device operating system’s permissions.",
+     "start": 12099,
+     "end": 12322,
+     "severity": "medium",
+     "explanation": "Davranışınız çerez ve benzeri araçlarla izlenir, reklam için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "tracking",
+     "quote": "Automattic uses cookies and other technologies like pixel tags to help us identify and track visitors, usage, and access preferences for our Services, as well as track and understand email campaign effectiveness and to deliver targeted ads.",
+     "start": 13662,
+     "end": 13902,
+     "severity": "medium",
+     "explanation": "Davranışınız çerez ve benzeri araçlarla izlenir, reklam için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "tracking",
+     "quote": "For more information about our use of cookies and other technologies for tracking, including how you can control the use of cookies, please see our Cookie Policy.",
+     "start": 13903,
+     "end": 14065,
+     "severity": "medium",
+     "explanation": "Davranışınız çerez ve benzeri araçlarla izlenir, reklam için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "tracking",
+     "quote": "Limit access to information on your mobile device: Your mobile device operating system should provide you with the option to discontinue our ability to collect stored information or location information via our mobile apps.",
+     "start": 30228,
+     "end": 30451,
+     "severity": "medium",
+     "explanation": "Davranışınız çerez ve benzeri araçlarla izlenir, reklam için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "tracking",
+     "quote": "Our opt-out is managed through cookies, so if you delete cookies, your browser is set to delete cookies automatically after a certain length of time, or if you visit sites in a different browser, you’ll need to make this selection again.",
+     "start": 36886,
+     "end": 37123,
+     "severity": "medium",
+     "explanation": "Davranışınız çerez ve benzeri araçlarla izlenir, reklam için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "tracking",
+     "quote": "Your Information & Personalized Advertising",
+     "start": 37643,
+     "end": 37686,
+     "severity": "medium",
+     "explanation": "Davranışınız çerez ve benzeri araçlarla izlenir, reklam için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "tracking",
+     "quote": "As part of our advertising program, we and our users do use cookies to share certain device identifiers and information about your browsing activities with our advertising partners, and those advertising partners may use that information to show you personalized ads on some of our users’ sites and some of our own.",
+     "start": 38129,
+     "end": 38444,
+     "severity": "medium",
+     "explanation": "Davranışınız çerez ve benzeri araçlarla izlenir, reklam için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "tracking",
+     "quote": "March 10, 2009: Added Ads paragraph to alert users that ads from third parties may use cookies.",
+     "start": 51859,
+     "end": 51954,
+     "severity": "medium",
+     "explanation": "Davranışınız çerez ve benzeri araçlarla izlenir, reklam için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_retention",
+     "quote": "We store personal information for only as long as we have a reason to keep it.",
+     "start": 285,
+     "end": 363,
+     "severity": "medium",
+     "explanation": "Verileriniz hesabınızı kapattıktan sonra da veya belirsiz süre saklanabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_retention",
+     "quote": "We retain the logs for this period of time in order to, among other things, analyze traffic to Automattic’s websites and investigate issues if something goes wrong on one of our websites.",
+     "start": 28282,
+     "end": 28469,
+     "severity": "medium",
+     "explanation": "Verileriniz hesabınızı kapattıktan sonra da veya belirsiz süre saklanabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_retention",
+     "quote": "If you are a job applicant, we will keep your personal data during the application process, and for a certain period thereafter.",
+     "start": 28818,
+     "end": 28946,
+     "severity": "medium",
+     "explanation": "Verileriniz hesabınızı kapattıktan sonra da veya belirsiz süre saklanabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_retention",
+     "quote": "Please keep in mind that we may continue to retain your information after closing your account, as described in How Long We Keep Information above — for example, when that information is reasonably needed to comply with (or demonstrate our compliance with) legal obligations such as law enforcement requests, or reasonably needed for our legitimate business interests.",
+     "start": 31761,
+     "end": 32129,
+     "severity": "medium",
+     "explanation": "Verileriniz hesabınızı kapattıktan sonra da veya belirsiz süre saklanabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_retention",
+     "quote": "November 2, 2016: Added that comments submitted as missed spam are retained by Akismet to improve future performance.",
+     "start": 51158,
+     "end": 51275,
+     "severity": "medium",
+     "explanation": "Verileriniz hesabınızı kapattıktan sonra da veya belirsiz süre saklanabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    }
+   ],
+   "rejected": [],
+   "injections": [],
+   "hiddenChars": 0,
+   "notes": []
+  }
+ },
+ {
+  "id": "basecamp-privacy",
+  "report": {
+   "url": "https://github.com/basecamp/policies/blob/master/privacy/index.md",
+   "title": "Basecamp Privacy Policy",
+   "engine": "kural taraması",
+   "mode": "rules",
+   "coverage": 0,
+   "score": {
+    "low": 0,
+    "high": 36,
+    "label": "Düşük ile orta arası"
+   },
+   "findings": [
+    {
+     "category": "data_sharing",
+     "quote": "We promise we never sell your data: never have, never will.",
+     "start": 248,
+     "end": 307,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "When we access or disclose your information",
+     "start": 452,
+     "end": 495,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "We’ll never sell your personal information to third parties, and we won’t use your name or company in marketing statements without your permission either.",
+     "start": 3295,
+     "end": 3449,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "When we access or disclose your information",
+     "start": 8725,
+     "end": 8768,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "We may disclose your information at your direction if you integrate a third-party service into your use of our products.",
+     "start": 9256,
+     "end": 9376,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "It is 37signals’ policy to notify affected users before we disclose data unless we are legally prohibited from doing so, and except in some emergency cases.",
+     "start": 11992,
+     "end": 12148,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "We do not disclose preserved data unless required by law or compelled by a court order that we choose not to appeal.",
+     "start": 12394,
+     "end": 12510,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "If we are audited by a tax authority, we may be required to disclose billing-related information.",
+     "start": 12727,
+     "end": 12824,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "If that happens, we will disclose only the minimum needed, such as billing addresses and tax exemption information.",
+     "start": 12825,
+     "end": 12940,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "Finally, if 37signals is acquired by or merges with another company — we don’t plan on that, but if it happens — we’ll notify you well before any of your personal information is transferred or becomes subject to a different privacy policy.",
+     "start": 12941,
+     "end": 13180,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "You have the right to know what personal information is collected, used, shared or sold.",
+     "start": 13373,
+     "end": 13461,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "(Again: we never have and never will sell your personal data.)",
+     "start": 14684,
+     "end": 14746,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "If you are located in the European Union, UK, or elsewhere outside of the United States, please be aware that any information you provide to us will be transferred to and stored in the United States.",
+     "start": 19827,
+     "end": 20026,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "The European Data Protection Board (EDPB) has issued guidance that personal data transferred out of the EU must be treated with the same level of protection that is granted under EU privacy law.",
+     "start": 20187,
+     "end": 20381,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "UK law provides similar safeguards for UK user data that is transferred out of the UK.",
+     "start": 20382,
+     "end": 20468,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "There are also a few ad hoc cases where EU personal data may be transferred to the U.S. in connection with 37signals operations, for instance, if an EU user signs up for our newsletter or participates in one of our surveys or buys swag from our company online store.",
+     "start": 20707,
+     "end": 20973,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "Such transfers are only occasional and data is transferred under the Article 49(1)(b) derogation under GDPR and the UK version of GDPR.",
+     "start": 20974,
+     "end": 21109,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "The length of time for which we retain information depends on the purposes for which we collected and use it and your choices, after which time we may delete and/or aggregate it.",
+     "start": 19309,
+     "end": 19487,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "We may update this policy as needed to comply with relevant regulations and reflect any new practices.",
+     "start": 21132,
+     "end": 21234,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "tracking",
+     "quote": "The web analytics we use are described further in the Advertising and Cookies section.",
+     "start": 5351,
+     "end": 5437,
+     "severity": "medium",
+     "explanation": "Davranışınız çerez ve benzeri araçlarla izlenir, reklam için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "tracking",
+     "quote": "We also use persistent first-party cookies and some third-party cookies to store certain preferences, make it easier for you to use our applications, and perform A/B testing as well as support some analytics.",
+     "start": 6679,
+     "end": 6887,
+     "severity": "medium",
+     "explanation": "Davranışınız çerez ve benzeri araçlarla izlenir, reklam için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "tracking",
+     "quote": "It might also collect information such as your browser type, operating system, web pages visited, duration of visit, content viewed, and other click-stream data.",
+     "start": 7001,
+     "end": 7162,
+     "severity": "medium",
+     "explanation": "Davranışınız çerez ve benzeri araçlarla izlenir, reklam için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_retention",
+     "quote": "We keep this content as long as your account is active.",
+     "start": 4357,
+     "end": 4412,
+     "severity": "medium",
+     "explanation": "Verileriniz hesabınızı kapattıktan sonra da veya belirsiz süre saklanabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_retention",
+     "quote": "We also log all account access by full IP address for security and fraud prevention purposes, and we keep this login data for as long as your product account is active.",
+     "start": 4655,
+     "end": 4823,
+     "severity": "medium",
+     "explanation": "Verileriniz hesabınızı kapattıktan sonra da veya belirsiz süre saklanabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_retention",
+     "quote": "We keep your information for the time necessary for the purposes for which it is processed.",
+     "start": 19217,
+     "end": 19308,
+     "severity": "medium",
+     "explanation": "Verileriniz hesabınızı kapattıktan sonra da veya belirsiz süre saklanabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_retention",
+     "quote": "The length of time for which we retain information depends on the purposes for which we collected and use it and your choices, after which time we may delete and/or aggregate it.",
+     "start": 19309,
+     "end": 19487,
+     "severity": "medium",
+     "explanation": "Verileriniz hesabınızı kapattıktan sonra da veya belirsiz süre saklanabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_retention",
+     "quote": "We may also retain and use this information as necessary to comply with our legal obligations, resolve disputes, and enforce our agreements.",
+     "start": 19488,
+     "end": 19628,
+     "severity": "medium",
+     "explanation": "Verileriniz hesabınızı kapattıktan sonra da veya belirsiz süre saklanabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    }
+   ],
+   "rejected": [],
+   "injections": [],
+   "hiddenChars": 0,
+   "notes": []
+  }
+ },
+ {
+  "id": "basecamp-tos",
+  "report": {
+   "url": "https://github.com/basecamp/policies/blob/master/terms/index.md",
+   "title": "Basecamp Terms of Service",
+   "engine": "kural taraması",
+   "mode": "rules",
+   "coverage": 0,
+   "score": {
+    "low": 0,
+    "high": 31,
+    "label": "Düşük ile orta arası"
+   },
+   "findings": [
+    {
+     "category": "data_sharing",
+     "quote": "If you are using a free version of one of our Services, it is really free: we do not ask you for your credit card and — just like for customers who pay for our Services — we do not sell your data.",
+     "start": 2973,
+     "end": 3169,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "As a US company with all data infrastructure located in the US, we only preserve or share customer data if compelled by a US government authority with a legally binding order or proper request under the Stored Communications Act, or in limited circumstances in the event of an emergency request.",
+     "start": 9576,
+     "end": 9871,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "If 37signals is audited by a tax authority, we only share the bare minimum billing information needed to complete the audit.",
+     "start": 10148,
+     "end": 10272,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "We do not retain, use, disclose, or sell any of that information for any other commercial purposes unless we have your explicit permission.",
+     "start": 10930,
+     "end": 11069,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "We may update these Terms of Service (\"Terms\") in the future.",
+     "start": 1170,
+     "end": 1231,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "If you violate any of the Terms, we may terminate your account.",
+     "start": 1863,
+     "end": 1926,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "The Company cannot and will not be liable for any loss or damage from your failure to comply with this security obligation.",
+     "start": 2278,
+     "end": 2401,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "We have the right to suspend or terminate your account and refuse any and all current or future use of our Services for any reason at any time.",
+     "start": 5439,
+     "end": 5582,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "We also reserve the right to refuse the use of the Services to anyone for any reason at any time.",
+     "start": 5880,
+     "end": 5977,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "We reserve the right at any time to modify or discontinue, temporarily or permanently, any part of our Services with or without notice.",
+     "start": 6896,
+     "end": 7031,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "However, we may choose to change the prices for existing customers.",
+     "start": 7169,
+     "end": 7236,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "We reserve the right to temporarily disable your account if your usage significantly exceeds the average usage of other customers of the Services.",
+     "start": 7793,
+     "end": 7939,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "You expressly understand and agree that we are not liable for any damages or losses resulting from your use of the API or third-party products that access data via the API.",
+     "start": 13999,
+     "end": 14171,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "We are not liable or accountable for any of these third-party integrations.",
+     "start": 15308,
+     "end": 15383,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "You expressly understand and agree that the Company shall not be liable, in law or in equity, to you or to any third party for any direct, indirect, incidental, lost profits, special, consequential, punitive or exemplary damages, including, but not limited to, damages for loss of profits, goodwill, use, data or other intangible losses (even if the Company has been advised of the possibility of such damages), resulting from: (i) the use or the inability to use the Services;",
+     "start": 15472,
+     "end": 15949,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    }
+   ],
+   "rejected": [],
+   "injections": [],
+   "hiddenChars": 0,
+   "notes": []
+  }
+ },
+ {
+  "id": "github-tos",
+  "report": {
+   "url": "https://github.com/github/docs/blob/main/content/site-policy/github-terms/github-terms-of-service.md",
+   "title": "GitHub Terms of Service",
+   "engine": "kural taraması",
+   "mode": "rules",
+   "coverage": 0,
+   "score": {
+    "low": 0,
+    "high": 58,
+    "label": "Düşük ile yüksek arası"
+   },
+   "findings": [
+    {
+     "category": "ai_training",
+     "quote": "You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates.",
+     "start": 14807,
+     "end": 15166,
+     "severity": "medium",
+     "explanation": "Verileriniz veya içeriğiniz yapay zekâ modellerini eğitmek için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "ai_training",
+     "quote": "For the avoidance of doubt, use of Your Content to develop, train, and improve artificial intelligence and machine learning models and technologies of GitHub and our Affiliates is within the scope of this license and does not constitute a sale or other restricted transfer of Your Content.",
+     "start": 15458,
+     "end": 15747,
+     "severity": "medium",
+     "explanation": "Verileriniz veya içeriğiniz yapay zekâ modellerini eğitmek için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "ai_training",
+     "quote": "If you provide your private repository content as Input to AI Features, we may use that Input to provide, develop, train, and improve the Service, including AI Features.",
+     "start": 21543,
+     "end": 21712,
+     "severity": "medium",
+     "explanation": "Verileriniz veya içeriğiniz yapay zekâ modellerini eğitmek için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "ai_training",
+     "quote": "You also grant GitHub and its Affiliates a license to collect and use your Inputs and Outputs to develop, train and improve artificial intelligence and machine learning models and technologies including those that power AI Features, unless (a) you opt out through your account settings, or (b) your use of the Service is governed by a GitHub Customer Agreement or volume licensing agreement.",
+     "start": 26533,
+     "end": 26924,
+     "severity": "medium",
+     "explanation": "Verileriniz veya içeriğiniz yapay zekâ modellerini eğitmek için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "Limitation of Liability | We will not be liable for damages or losses arising from your use or inability to use the service or otherwise arising under this agreement.",
+     "start": 2560,
+     "end": 2726,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "Changes to these Terms of Service | We may modify this agreement, but we will give you 30 days' notice of material changes. |",
+     "start": 2896,
+     "end": 3021,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "GitHub cannot and will not be liable for any loss or damage from your failure to comply with this security obligation.",
+     "start": 11344,
+     "end": 11462,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "We may refuse or remove User-Generated Content that violates applicable law or our terms and policies.",
+     "start": 13996,
+     "end": 14098,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates.",
+     "start": 14807,
+     "end": 15166,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "By making a repository public, you grant other Users a nonexclusive, worldwide license to use, display, perform and reproduce (by forking) Your Content through the Service as permitted by GitHub's functionality.",
+     "start": 16133,
+     "end": 16344,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "You may grant additional rights by adopting a license.",
+     "start": 16345,
+     "end": 16399,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "You also grant GitHub and its Affiliates a license to collect and use your Inputs and Outputs to develop, train and improve artificial intelligence and machine learning models and technologies including those that power AI Features, unless (a) you opt out through your account settings, or (b) your use of the Service is governed by a GitHub Customer Agreement or volume licensing agreement.",
+     "start": 26533,
+     "end": 26924,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "If you choose to give us any ideas, know-how, algorithms, code contributions, suggestions, enhancement requests, recommendations or any other feedback for our products or services (collectively, “Feedback”), you acknowledge and agree that GitHub will have a royalty-free, fully paid-up, worldwide, transferable, sub-licensable, irrevocable and perpetual license to implement, use, modify, commercially exploit and/or incorporate the Feedback into our products, services, and documentation.",
+     "start": 31419,
+     "end": 31908,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "refund",
+     "quote": "Payment Based on Plan For monthly or yearly payment plans, the Service is billed in advance on a monthly or yearly basis respectively and is non-refundable.",
+     "start": 33098,
+     "end": 33254,
+     "severity": "medium",
+     "explanation": "Ödediğiniz ücretin iadesi yapılmayabilir veya sınırlıdır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "refund",
+     "quote": "There will be no refunds or credits for partial months of service, downgrade refunds, or refunds for months unused with an open Account; however, the service will remain active for the length of the paid billing period.",
+     "start": 33255,
+     "end": 33474,
+     "severity": "medium",
+     "explanation": "Ödediğiniz ücretin iadesi yapılmayabilir veya sınırlıdır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "refund",
+     "quote": "Amounts payable under this Agreement are non-refundable, except as otherwise provided in this Agreement.",
+     "start": 34250,
+     "end": 34354,
+     "severity": "medium",
+     "explanation": "Ödediğiniz ücretin iadesi yapılmayabilir veya sınırlıdır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "GitHub has the right to suspend or terminate your access to all or any part of the Website at any time, with or without cause, with or without notice, effective immediately.",
+     "start": 36903,
+     "end": 37076,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "Short version: We will not be liable for damages or losses arising from your use or inability to use the service or otherwise arising under this agreement.",
+     "start": 39724,
+     "end": 39879,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "You understand and agree that we will not be liable to you or any third party for any loss of profits, use, goodwill, or data, or for any incidental, indirect, special, consequential or exemplary damages, however arising, that result from",
+     "start": 39950,
+     "end": 40188,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "Our liability is limited whether or not we have been informed of the possibility of such damages, and even if a remedy set forth in this Agreement is found to have failed of its essential purpose.",
+     "start": 40785,
+     "end": 40981,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "So while we may modify this agreement at any time, we will notify users of any material changes and give you time to adjust to them.",
+     "start": 42400,
+     "end": 42532,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "We reserve the right, at our sole discretion, to amend these Terms of Service at any time and will update these Terms of Service in the event of any such amendments.",
+     "start": 42533,
+     "end": 42698,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "Customer's continued use of the Service after those 30 days constitutes agreement to those revisions of this Agreement.",
+     "start": 42954,
+     "end": 43073,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "For any other modifications, your continued use of the Website constitutes agreement to our revisions of these Terms of Service.",
+     "start": 43074,
+     "end": 43202,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "We reserve the right at any time and from time to time to modify or discontinue, temporarily or permanently, the Website (or any part of it) with or without notice.",
+     "start": 43274,
+     "end": 43438,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "indemnity",
+     "quote": "Release and Indemnification | You are fully responsible for your use of the service. |",
+     "start": 2804,
+     "end": 2890,
+     "severity": "medium",
+     "explanation": "Şirkete yönelik taleplerin masrafını siz ödemek zorunda kalabilirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_retention",
+     "quote": "You grant GitHub and our Affiliates the right to store, host, archive, parse, display, and make copies of Your Content as necessary to provide, develop, and improve the Service, including by training AI Features, and for the purpose of training, developing, and improving artificial intelligence and machine learning models and technologies of our Affiliates.",
+     "start": 14807,
+     "end": 15166,
+     "severity": "medium",
+     "explanation": "Verileriniz hesabınızı kapattıktan sonra da veya belirsiz süre saklanabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_retention",
+     "quote": "We will retain and use your information as necessary to comply with our legal obligations, resolve disputes, and enforce our agreements, but barring legal requirements, we will delete your full profile and the Content of your repositories within 90 days of cancellation or termination (though some information may remain in encrypted backups).",
+     "start": 36076,
+     "end": 36419,
+     "severity": "medium",
+     "explanation": "Verileriniz hesabınızı kapattıktan sonra da veya belirsiz süre saklanabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "indemnity",
+     "quote": "Release and Indemnification",
+     "start": 41082,
+     "end": 41109,
+     "severity": "medium",
+     "explanation": "Şirkete yönelik taleplerin masrafını siz ödemek zorunda kalabilirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "indemnity",
+     "quote": "You agree to indemnify us, defend us, and hold us harmless from and against any and all claims, liabilities, and expenses, including attorneys’ fees, arising out of your use of the Website and the Service, including but not limited to your violation of this Agreement, provided that GitHub (1) promptly gives you written notice of the claim, demand, suit or proceeding;",
+     "start": 41515,
+     "end": 41884,
+     "severity": "medium",
+     "explanation": "Şirkete yönelik taleplerin masrafını siz ödemek zorunda kalabilirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "jurisdiction",
+     "quote": "Except to the extent applicable law provides otherwise, this Agreement between you and GitHub and any access to or use of the Website or the Service are governed by the federal laws of the United States of America and the laws of the State of California, without regard to conflict of law provisions.",
+     "start": 43473,
+     "end": 43773,
+     "severity": "medium",
+     "explanation": "Uyuşmazlıkta belirli bir ülkenin hukuku ve mahkemesi geçerlidir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "jurisdiction",
+     "quote": "You and GitHub agree to submit to the exclusive jurisdiction and venue of the courts located in the City and County of San Francisco, California.",
+     "start": 43774,
+     "end": 43919,
+     "severity": "medium",
+     "explanation": "Uyuşmazlıkta belirli bir ülkenin hukuku ve mahkemesi geçerlidir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    }
+   ],
+   "rejected": [],
+   "injections": [],
+   "hiddenChars": 0,
+   "notes": []
+  }
+ },
+ {
+  "id": "wikimedia-tos-tr",
+  "report": {
+   "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use/tr",
+   "title": "Wikimedia Kullanım Koşulları (Türkçe)",
+   "engine": "kural taraması",
+   "mode": "rules",
+   "coverage": 0,
+   "score": {
+    "low": 0,
+    "high": 41,
+    "label": "Düşük ile orta arası"
+   },
+   "findings": [
+    {
+     "category": "dispute",
+     "quote": "Pazarlama Şirketi Arabuluculuğu arabulucunun hakem olduğu ölçüde Federal Tahkim Yasasına tabidir.",
+     "start": 41175,
+     "end": 41272,
+     "severity": "medium",
+     "explanation": "Mahkemeye gitme, toplu dava açma veya süre hakkınız kısıtlanır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "Şu lisanslama şartlarını kabul ediyorsunuz:",
+     "start": 19649,
+     "end": 19692,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "Telif hakkına sahip olduğunuz metin: Telif hakkının sahibi olduğunuz metni gönderdiğinizde ona aşağıdaki lisansları vermeyi kabul etmiş olursunuz:",
+     "start": 19693,
+     "end": 19839,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "Bu durumda, katkı sağladığınız her metni o belli lisans altında lisanslamayı kabul edersiniz.",
+     "start": 20242,
+     "end": 20335,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "Metin aktarmak: Başka yerde bulduğunuz veya başkalarıyla birlikte kaleme aldığınız metni aktarabilirsiniz fakat bu durumda metnin CC BY-SA 3.0 lisansı (veya yukarıda açıklandığı gibi Proje sürümü veya özelliği tarafından öyle gerektirilmesi durumunda başka bir lisans)(\"CC BY-SA\") ile bağdaştığına garanti vermelisiniz.",
+     "start": 21475,
+     "end": 21794,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "Metin dışı medya eklediğinizde Lisanslama Politikamızda bu tür lisanslar için açıklanan yükümlülüklere uymayı kabul ettiğiniz gibi katkıda bulunduğunuz Proje edisyonu veya özelliğine özgü gerekliliklere uymayı da kabul etmiş olursunuz.",
+     "start": 22555,
+     "end": 22790,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "Bu durumda, bağdaşık CC BY-SA lisansına uymayı ve GFDL altında yeniden lisanslamamayı kabul etmiş olursunuz.",
+     "start": 24924,
+     "end": 25032,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "Yeniden-kullanılan materyalde değişiklikler ve ilaveler: Bir Proje web sitesinden aldığınız metni değiştirirken veya ilaveler yaparken, değiştirilen veya eklenen içeriği CC BY-SA 3.0 veya daha sonraki (ya da yukarıda açıklandığı gibi spesifik Proje sürümü veya özelliğinin gerektirdiği farklı bir lisans) altında lisanslamayı kabul edersiniz.",
+     "start": 25922,
+     "end": 26264,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "Bir Proje web sitesinden aldığınız herhangi bir metin-dışı medyada değişiklik veya ilave yaparken, değiştirilen veya eklenen içeriği çalışma hangi lisans altında ise onun altında lisanslamayı kabul edersiniz.",
+     "start": 26265,
+     "end": 26473,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "Dağıttığınız her bir kopya veya değiştirilmiş sürüm için, lisansın metnine veya bir lisans kopyasının kendisine bir hiperbağlantı veya URL vermenin yanısıra, çalışmanın hangi lisans altında yayınlandığını belirten bir lisanslama bildirisi eklemeyi kabul ediyorsunuz.",
+     "start": 26737,
+     "end": 27003,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "Proje web sitelerini, düzgün bir şekilde çalışmasını kolaylaştırmak ve kendimizin, kullanıcılarımızın, lisans verenlerimizin, ortaklarımızın ve kamuoyunun haklarını, mülklerini ve güvenliğini korumak için tasarlanmış bir şekilde yönetmek.",
+     "start": 33368,
+     "end": 33606,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "Bildirimleri veya kullanıcılardan, üçüncü kişilerden gelen, yasa dışı olduğu iddia edilen veya başka bir şekilde sorunlu içerik veya davranış hakkında veya bu tür yazışmaların kötü niyetli, tekrarlayan, asılsız ve/veya taciz edici olması durumunda moderasyon eylemlerine karşı itiraz talebinde bulunulması gibi diğer yazışmaları işleme almayı askıya alma hakkımızı (geçici veya sürekli olarak), yasadışı olduğu edilen saklı tutuyoruz.",
+     "start": 35920,
+     "end": 36354,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "Uygun koşullarda, e-posta adresiniz dahi e-posta sistem(ler)imizde engellenebilir ve bizimle bu engel sürecinde ileri yazışmalar yapmak isterseniz bizimle posta adresimiz üzerinden iletişime geçmeniz gerekebilir.",
+     "start": 36355,
+     "end": 36567,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "Bölüm’de tarif edildiği şekliyle) hizmetlerimizin bir kısmı veya tamamını sonlandırmak, bu Kullanım Koşullarını sonlandırmak, hesabınızı veya erişiminizi engellemek veya bir kullanıcı olarak sizi engellemek zorunlu olabilir.",
+     "start": 37768,
+     "end": 37992,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "Eğer hesabınız veya erişiminiz engellendiyse veya bir nedenle sonlandırıldıysa telifi serbest katkılarınız herkesçe görülebilir durumda kalacaktır (geçerli politikalara tabi olarak) ve size aksini bildirmediğimiz sürece genel kullanıma açık sayfalarımıza sadece Projelerdeki halka açık içeriği okumak üzere erişebilirsiniz.",
+     "start": 37993,
+     "end": 38316,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "Bildirim yaparak veya bildirim olmaksızın herhangi bir zaman hizmeti askıya alma veya sonlandırma hakkını saklı tutarız.",
+     "start": 38396,
+     "end": 38516,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "Wikimedia Vakfı bu tür hasar olasılığı bildirilmiş olsa da olmasa da kâr, iyi niyet, kullanım, veri kaybı ya da maddi olmayan diğer için tazminat da dahil olmak üzere ancak bunlarla sınırlı olmamak üzere, size ya da herhangi bir doğrudan, dolaylı, arızi, özel, dolaylı veya örnek zararlar için herhangi bir diğer tarafa karşı sorumlu olmayacaktır.",
+     "start": 43648,
+     "end": 43995,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "Hiçbir hükmü bu Kullanım Koşullarının aksine olmasa da Biz (Wikimedia Vakfı) ve siz Proje veya Proje edisyonlarında kullanılan hiçbir ücretsiz lisansın geçerli koşul ve gereklerini, söz konusu ücretsiz lisansa bu Kullanım Koşulları ile izin verilmişse değiştirmemeyi kabul edersiniz.",
+     "start": 46891,
+     "end": 47174,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_retention",
+     "quote": "Kurul kararı veya bu Kullanım Koşulları’nın aksine topluluğun kararlaştırdığı politikalar, ister tek bir Proje sürümünü ister birden çok Proje sürümünü içersin (Küresel Yasaklar Politikası gibi), ilgili topluluk tarafından kendi süreçlerine göre değiştirilebilir.",
+     "start": 35147,
+     "end": 35410,
+     "severity": "medium",
+     "explanation": "Verileriniz hesabınızı kapattıktan sonra da veya belirsiz süre saklanabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "jurisdiction",
+     "quote": "Ayrıca California eyaleti yasalarının ve de uygulanabildiği ölçüde Amerika Birleşik Devletleri yasalarının bu Kullanım Koşulları’nda geçerli olacağını, sizinle aramızda doğabilecek herhangi bir yasal işlemde (kanunlar ihtilafına dair kuralları dikkate almaksızın) San Francisco County, California’da bulunan mahkemelerin yargı yetkisine tabi olmayı ve uygun yargı yeri olduğunu kabul ediyorsunuz.",
+     "start": 39261,
+     "end": 39657,
+     "severity": "medium",
+     "explanation": "Uyuşmazlıkta belirli bir ülkenin hukuku ve mahkemesi geçerlidir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "jurisdiction",
+     "quote": "Pazarlama Şirketi Arabuluculuğu arabulucunun hakem olduğu ölçüde Federal Tahkim Yasasına tabidir.",
+     "start": 41175,
+     "end": 41272,
+     "severity": "medium",
+     "explanation": "Uyuşmazlıkta belirli bir ülkenin hukuku ve mahkemesi geçerlidir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "jurisdiction",
+     "quote": "Bazı eyaletler veya yargı yerleri bu bölümde görülen türde sorumluluk reddine izin vermezler; bu durumda sözkonusu hükümler sizin için yasaya bağlı olarak kısmen veya tamamen uygulanmayabilir.",
+     "start": 43397,
+     "end": 43589,
+     "severity": "medium",
+     "explanation": "Uyuşmazlıkta belirli bir ülkenin hukuku ve mahkemesi geçerlidir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "jurisdiction",
+     "quote": "Sorumluluğumuz yürürlükteki yasaların izin verdiği ölçüde sınırlanmış olsa da uygulanacak hukukun, yükümlülüğün sınırlanmasına veya arızi veya dolaylı hasarların sınırlandırılmasına ya da hariç tutulmasına izin vermemesi durumunda, yukarıdaki sınırlama veya istisna, sizin için geçerli olmayabilir.",
+     "start": 44075,
+     "end": 44373,
+     "severity": "medium",
+     "explanation": "Uyuşmazlıkta belirli bir ülkenin hukuku ve mahkemesi geçerlidir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "jurisdiction",
+     "quote": "Eğer bu Kullanım Koşulları’nın herhangi bir hükmü veya bir hükmün bir kısmı yasaya aykırı, geçersiz veya uygulanamaz ise o hüküm ya da hükmün o kısmı bu Kullanım Koşulları’ndan ayrılacak ve mümkün olan azami ölçüde uygulanacak ve bu Kullanım Koşulları’nın diğer tüm hükümleri tüm gücü ve etkisi ile kalacaktır.",
+     "start": 47433,
+     "end": 47743,
+     "severity": "medium",
+     "explanation": "Uyuşmazlıkta belirli bir ülkenin hukuku ve mahkemesi geçerlidir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    }
+   ],
+   "rejected": [],
+   "injections": [],
+   "hiddenChars": 0,
+   "notes": []
+  }
+ },
+ {
+  "id": "wordpress-tos",
+  "report": {
+   "url": "https://wordpress.com/tos/",
+   "title": "WordPress.com Terms of Service",
+   "engine": "kural taraması",
+   "mode": "rules",
+   "coverage": 0,
+   "score": {
+    "low": 0,
+    "high": 76,
+    "label": "Düşük ile çok yüksek arası"
+   },
+   "findings": [
+    {
+     "category": "auto_renewal",
+     "quote": "For recurring fees (AKA subscriptions), your subscription begins on your purchase date, and we’ll bill or charge you in the automatically-renewing interval (such as monthly, annually, or biennially) you select, on a pre-pay basis until you cancel, which you can do at any time by contacting the relevant support team.",
+     "start": 9604,
+     "end": 9921,
+     "severity": "medium",
+     "explanation": "Siz iptal etmedikçe abonelik kendiliğinden yenilenir ve ücret alınır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "auto_renewal",
+     "quote": "By enrolling in a subscription, you authorize us to automatically charge the then-applicable fees and Taxes for each subsequent subscription period until the subscription is canceled.",
+     "start": 11896,
+     "end": 12079,
+     "severity": "medium",
+     "explanation": "Siz iptal etmedikçe abonelik kendiliğinden yenilenir ve ücret alınır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "auto_renewal",
+     "quote": "If you received a discount, used a coupon code, or subscribed during a free trial or promotion, your subscription will automatically renew for the full price of the subscription at the end of the discount period.",
+     "start": 12080,
+     "end": 12292,
+     "severity": "medium",
+     "explanation": "Siz iptal etmedikçe abonelik kendiliğinden yenilenir ve ücret alınır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "auto_renewal",
+     "quote": "This means that unless you cancel a subscription, it’ll automatically renew and we’ll charge your payment method(s).",
+     "start": 12293,
+     "end": 12409,
+     "severity": "medium",
+     "explanation": "Siz iptal etmedikçe abonelik kendiliğinden yenilenir ve ücret alınır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "auto_renewal",
+     "quote": "The date for the automatic renewal is based on the date of the original purchase and cannot be changed.",
+     "start": 12575,
+     "end": 12678,
+     "severity": "medium",
+     "explanation": "Siz iptal etmedikçe abonelik kendiliğinden yenilenir ve ücret alınır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "auto_renewal",
+     "quote": "Any recurring payments you make to a WordPress.com website owner (like a website subscription) are automatically renewed.",
+     "start": 16357,
+     "end": 16478,
+     "severity": "medium",
+     "explanation": "Siz iptal etmedikçe abonelik kendiliğinden yenilenir ve ücret alınır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "auto_renewal",
+     "quote": "This means that unless you or the website owner cancels your website subscription before the end of the subscription period, it’ll automatically renew and your payment method will be charged.",
+     "start": 16479,
+     "end": 16670,
+     "severity": "medium",
+     "explanation": "Siz iptal etmedikçe abonelik kendiliğinden yenilenir ve ücret alınır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "auto_renewal",
+     "quote": "For example, if you select an annually renewing website subscription, you’ll be automatically charged once each year until the subscription is canceled.",
+     "start": 16671,
+     "end": 16823,
+     "severity": "medium",
+     "explanation": "Siz iptal etmedikçe abonelik kendiliğinden yenilenir ve ücret alınır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "auto_renewal",
+     "quote": "must comply with all applicable laws (such as those relating to automatic renewal, providing consumer disclosures, issuing the appropriate receipts, etc.) and agree not to engage in unfair, deceptive, or abusive acts or practices.",
+     "start": 39155,
+     "end": 39385,
+     "severity": "medium",
+     "explanation": "Siz iptal etmedikçe abonelik kendiliğinden yenilenir ve ücret alınır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_sharing",
+     "quote": "Please refer to our privacy policy for details on how we otherwise collect, use, and disclose data made available to us as part of WooPayments.",
+     "start": 47152,
+     "end": 47295,
+     "severity": "medium",
+     "explanation": "Kişisel verileriniz üçüncü taraflarla paylaşılabilir veya aktarılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "You also agree that we may automatically change, update, or add on to our Services as stated in the Terms, and the Agreement will apply to any changes.",
+     "start": 2706,
+     "end": 2857,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "We’re not liable for any acts or omissions by you, including any damages of any kind incurred as a result of your acts or omissions.",
+     "start": 5723,
+     "end": 5855,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "If we believe your account has been compromised, we may suspend or disable it.",
+     "start": 6108,
+     "end": 6186,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "We may change our fees at any time in accordance with these Terms and requirements under applicable law.",
+     "start": 12986,
+     "end": 13090,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "This means that we may change our fees going forward, start charging fees for Services that were previously free, or remove or update features or functionality that were previously included in the fees.",
+     "start": 13091,
+     "end": 13293,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "refund",
+     "quote": "In all other cases, there are no refunds and all payments are final.",
+     "start": 13485,
+     "end": 13553,
+     "severity": "medium",
+     "explanation": "Ödediğiniz ücretin iadesi yapılmayabilir veya sınırlıdır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "You grant us a worldwide, royalty-free, transferable, sub-licensable, and non-exclusive license to use, reproduce, modify, distribute, adapt, publicly display, and publish the Content for the purpose of providing and improving our products and Services and promoting your website Content.",
+     "start": 20397,
+     "end": 20685,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "If we provide you with a refund for your purchase of our design services, you may not use the website or its layout, web design, content, or other development we have provided to you, and we reserve the right to delete or revert the website to its previous state.",
+     "start": 24441,
+     "end": 24704,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "You grant us a worldwide, royalty-free, transferable, sub-licensable, and non-exclusive license to use, reproduce, modify, distribute, adapt, publicly display, and publish the Content for the purpose of providing and improving our products and Services and promoting your profile (including via the API).",
+     "start": 28074,
+     "end": 28378,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "In order to address security vulnerabilities, we may automatically update your version of Jetpack or access your website to remove malicious code.",
+     "start": 33111,
+     "end": 33257,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "You grant us a worldwide, royalty-free, transferable, sub-licensable, non-exclusive license to use, reproduce, modify, distribute, adapt, publicly display, publish, copy, and store Jetpack Content for the purpose of providing and improving our products and Services and promoting your website Content.",
+     "start": 33514,
+     "end": 33815,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "To address security vulnerabilities, we may automatically update your version of VaultPress, or access your website to remove malicious code.",
+     "start": 36085,
+     "end": 36226,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "You also grant us a worldwide, royalty-free, transferable, sub-licensable, and non-exclusive license to use, reproduce, modify, distribute, adapt, and store your VaultPress Content for the purpose of operating and improving our products and Services.",
+     "start": 36474,
+     "end": 36724,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "If you don’t claim it in time, we may turn it off and delete it.",
+     "start": 37841,
+     "end": 37905,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "We may terminate your access to our Services or force refunds (where possible) to your subscribers and customers without notice to you if we determine (in our sole discretion) that your use violates the Agreement, or if a payment processor or regulatory authority requires it.",
+     "start": 42536,
+     "end": 42812,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "refund",
+     "quote": "Please note that we have no obligation to reimburse or refund these revenue-based fees when you issue refunds to your subscribers or customers.",
+     "start": 43258,
+     "end": 43401,
+     "severity": "medium",
+     "explanation": "Ödediğiniz ücretin iadesi yapılmayabilir veya sınırlıdır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "We may refuse, condition, or suspend any transaction or account (including your use of WooPayments) if we believe you have violated the Agreement or that your activities or transactions expose you, us, or others to unacceptable risks, as determined by us in our sole discretion.",
+     "start": 46424,
+     "end": 46702,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "We are not liable for any delays in shipments.",
+     "start": 49429,
+     "end": 49475,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "refund",
+     "quote": "Unless a refund is required by law, there are no refunds for POS terminals and all transactions are final.",
+     "start": 49476,
+     "end": 49582,
+     "severity": "medium",
+     "explanation": "Ödediğiniz ücretin iadesi yapılmayabilir veya sınırlıdır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "FedEx reserves the right to modify the FedEx Service Guide, including a modification of the published transportation rates, at any time without notice.",
+     "start": 53074,
+     "end": 53225,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "We may modify, suspend, or discontinue a Beta or your access to it at any time, with or without notice.",
+     "start": 56897,
+     "end": 57000,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "We may modify, suspend, or discontinue a Beta or your access to it at any time, with or without notice.",
+     "start": 56897,
+     "end": 57000,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "content_license",
+     "quote": "Using our Services doesn’t grant you any right or license to reproduce or otherwise use any Automattic or third-party trademarks.",
+     "start": 59138,
+     "end": 59267,
+     "severity": "medium",
+     "explanation": "Yüklediğiniz içeriği kullanması için şirkete geniş bir izin verirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "In rare cases we may at our discretion, suspend, disable, or remove Third-Party Services from your account or website.",
+     "start": 60963,
+     "end": 61081,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "We may modify the Terms from time to time, for example, to reflect changes to our Services (e.g., adding new features or benefits to our Services or retiring certain features of certain Services) or for legal, regulatory, or security reasons.",
+     "start": 61706,
+     "end": 61948,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "unilateral_change",
+     "quote": "By continuing to use our Services after we’ve notified you, you agree to be bound by the new Terms.",
+     "start": 62325,
+     "end": 62424,
+     "severity": "medium",
+     "explanation": "Şirket koşulları, fiyatı veya hizmeti tek başına değiştirebilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "We may terminate your access to all or any part of our Services at any time, with or without cause or notice, effective immediately, including if we believe, in our sole discretion, that you have violated this Agreement, any service guidelines, or other applicable terms.",
+     "start": 62574,
+     "end": 62845,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "We have the right (though not the obligation) to (i) reclaim your username or website’s URL due to prolonged inactivity, (ii) refuse or remove any content that, in our reasonable opinion, violates any part of this Agreement or any Automattic policy, or is in any way harmful or objectionable, (iii) ask you to make adjustments, restrict the resources your website uses, or terminate your access to the Services, if we believe your website’s storage or bandwidth usage burdens our systems (which is rare and typically only occurs when a website is used for file sharing or storage), or (iv) terminate or deny access to and use of any of our Services to any individual or entity for any reason.",
+     "start": 62846,
+     "end": 63538,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "refund",
+     "quote": "We will have no obligation to provide a refund of any fees previously paid.",
+     "start": 63539,
+     "end": 63614,
+     "severity": "medium",
+     "explanation": "Ödediğiniz ücretin iadesi yapılmayabilir veya sınırlıdır.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "Liability will be limited to foreseeable damages arising due to a breach of material contractual obligations typical for this type of contract.",
+     "start": 66202,
+     "end": 66345,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "This limitation of liability will not apply to any statutory liability that cannot be limited, to liability for death or personal injury caused by our negligence, liability caused by our willful misconduct or gross negligence, or our responsibility for something we have specifically promised to you.",
+     "start": 66459,
+     "end": 66759,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "You and we agree that we and our affiliates’ total liability is limited to the greater of $50 or the amount paid by you to use our Services during the 12 months preceding the claim;",
+     "start": 66760,
+     "end": 66941,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "liability",
+     "quote": "To the extent that our liability is limited or excluded, the limitations or exclusions will also apply to the personal liability of our employees, legal representatives, and vicarious agents.",
+     "start": 66942,
+     "end": 67133,
+     "severity": "medium",
+     "explanation": "Zarar görürseniz şirketin sorumluluğu sınırlıdır veya hiç yoktur.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "termination",
+     "quote": "We reserve the right to restrict or block your access, or access by any of your customers or potential customers (if applicable), to the Services and/or to terminate the Agreement at any time without notice if we determine, at our sole discretion, that such access may cause a violation or create unacceptable risk to us under export controls or sanctions.",
+     "start": 68670,
+     "end": 69026,
+     "severity": "medium",
+     "explanation": "Şirket hesabınızı kendi kararıyla askıya alabilir veya kapatabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "tracking",
+     "quote": "Some Third-Party Services may request or require access to your data — or to your visitors’ or customers’ data — through things like pixels or cookies.",
+     "start": 60243,
+     "end": 60394,
+     "severity": "medium",
+     "explanation": "Davranışınız çerez ve benzeri araçlarla izlenir, reklam için kullanılabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "data_retention",
+     "quote": "Refunds for unused shipping labels must be requested (like so for USPS) in your store’s wp-admin within 30 days of creating the label.",
+     "start": 55352,
+     "end": 55486,
+     "severity": "medium",
+     "explanation": "Verileriniz hesabınızı kapattıktan sonra da veya belirsiz süre saklanabilir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "indemnity",
+     "quote": "You agree to indemnify and hold harmless Automattic, its contractors, and its licensors, and their respective directors, officers, employees, and agents from and against any and all losses, liabilities, demands, damages, costs, claims, and expenses, including attorneys’ fees, arising out of or related to your use of our Services, including but not limited to your violation of the Agreement or any agreement with a provider of third-party services used in connection with the Services or applicable law, Content that you post, and any ecommerce activities conducted through your or another user’s website.",
+     "start": 67154,
+     "end": 67761,
+     "severity": "medium",
+     "explanation": "Şirkete yönelik taleplerin masrafını siz ödemek zorunda kalabilirsiniz.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    },
+    {
+     "category": "jurisdiction",
+     "quote": "Except to the extent any applicable law provides otherwise, the Agreement and any access to or use of our Services will be governed by the laws of the state of California, U.S.A., excluding its conflict of law provisions and the application of the United Nations Convention of Contracts for the International Sale of Goods, and the proper venue for any disputes arising out of or relating to the Agreement and any access to or use of our Services will be the state and federal courts located in San Francisco County, California, U.S.A.",
+     "start": 64492,
+     "end": 65027,
+     "severity": "medium",
+     "explanation": "Uyuşmazlıkta belirli bir ülkenin hukuku ve mahkemesi geçerlidir.",
+     "status": "uncertain",
+     "reasons": [
+      "Yalnızca kural taraması buldu, model çalışmadı."
+     ],
+     "source": "rule"
+    }
+   ],
+   "rejected": [],
+   "injections": [],
+   "hiddenChars": 0,
+   "notes": []
+  }
+ }
+]
